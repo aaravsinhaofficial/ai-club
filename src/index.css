@@ -24,10 +24,13 @@ a:hover {
 
 body {
   margin: 0;
-  display: flex;
-  place-items: center;
+  /* display: flex; */
+  /* place-items: center; */
   min-width: 320px;
   min-height: 100vh;
+  background: linear-gradient(to right, #4facfe 0%, #00f2fe 100%);
+  color: #333; /* Adjust text color for better readability on the gradient */
+
 }
 
 h1 {
@@ -65,4 +68,21 @@ button:focus-visible {
   button {
     background-color: #f9f9f9;
   }
+}
+
+nav {
+  background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent background for nav */
+  padding: 1rem;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 15px;
+  font-size: 1.1em;
+  color: #333; /* Darker link color */
+  text-decoration: none;
+}
+
+main {
+  padding: 20px;
 }
